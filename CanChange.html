@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChageEverything</title>
+    <link rel="stylesheet" href="CanChange.css">
+    <script src="CanChange.js"></script>
+    
+</head>
+<body>
+   
+    <div id="parent">
+
+    <div class="child">
+         <h1 id="heading">CanChange</h1>
+    </div>
+
+    <div class="child" id="child2">
+        <div id="area" contenteditable="true"></div>
+
+    </div>
+    <div class="child" id="child3">
+        <div id="bgcolor">
+            <h1 id="bgheadcolor">BackGround Color</h1>
+            <button class="btn" style="background-color: red;" onclick="changebgcolor('red')"></button>
+            <button class="btn" style="background-color: orange;" onclick="changebgcolor('orange')"></button>
+            <button class="btn" style="background-color: blue;" onclick="changebgcolor('blue')"></button>
+            <button class="btn" style="background-color: yellow;" onclick="changebgcolor('yellow')"></button>
+            <button class="btn" style="background-color: black;" onclick="changebgcolor('black')"></button>
+            <button class="btn" style="background-color: violet;" onclick="changebgcolor('violet')"></button>
+            
+        </div>
+        <div class="child" id="child4">
+            <div id="textcolor">
+                <h1>TextColor</h1>
+            <button class="btn" style="background-color: red;" onclick="changetextcolor('red')"></button>
+            <button class="btn" style="background-color: orange;" onclick="changetextcolor('orange')"></button>
+            <button class="btn" style="background-color: blue;" onclick="changetextcolor('blue')"></button>
+            <button class="btn" style="background-color: yellow;" onclick="changetextcolor('yellow')"></button>
+            <button class="btn" style="background-color: black;" onclick="changetextcolor('black')"></button>
+            <button class="btn" style="background-color: violet;" onclick="changetextcolor('violet')"></button>
+            </div>
+        </div>
+        
+    </div>
+
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,34 @@
+
+#parent{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    row-gap: 10px;
+}
+
+#heading{
+    background: linear-gradient(rgb(221, 245, 5),rgb(37, 174, 242));
+    color: transparent;
+    background-clip: text;
+    font-size: 60px;
+}
+
+#area{
+    height: 300px;
+    width: 300px;
+    border: black solid;
+    font-size: 33px;
+    font-weight: 700;
+    padding: 10px;
+    letter-spacing: 0.9px;
+
+}
+
+.btn{
+    height: 50px;
+    width: 50px;    
+    border-radius: 50%;
+    border: none;
+    
+}
